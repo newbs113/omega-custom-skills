@@ -1,0 +1,5 @@
+name: "autoclip_video"
+title: "Autoclip Video"
+description: "Find the most exciting moments in long videos or livestreams (YouTube heatmap + transcript scoring, scene/silence detection) and turn them into timestamped clip plans with original commentary scripts and captions; Joe's daily clip-research workflow, mystery and tense moments first."
+category: "Media"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "yt_kids_purba"
+title: "YT Kids Purba"
+description: "Produce Indonesian YouTube Shorts and videos of animated prehistoric-animal stories for kids with the local ffmpeg pipeline in ~/workspace/projects/yt-kids-purba (script templates, TTS narration, Ken Burns assembly, homemade background music); upload stays manual by Joe."
+category: "Media"
+include_in_prompt: true

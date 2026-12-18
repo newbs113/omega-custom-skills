@@ -1,0 +1,5 @@
+name: "gaya_animasi"
+title: "Gaya Animasi"
+description: "Create single-file HTML animations (9:16 looping scenes) in 10 visual styles: pixel art, claymation, risograph, Lego bricks, retro anime, miniature diorama, low poly 3D, paper cutout, watercolor, and neon; Joe can pick a style and scene, e.g. for kids prehistoric-animal videos or social clips."
+category: "Media"
+include_in_prompt: true

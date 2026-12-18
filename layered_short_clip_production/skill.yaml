@@ -1,0 +1,8 @@
+name: "layered_short_clip_production"
+title: "Layered Short Clip Production"
+description: "Produce and revise vertical short clips from separate footage, audio, caption, credit and effect layers so one element can change without rebuilding the whole batch."
+category: "Media"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
